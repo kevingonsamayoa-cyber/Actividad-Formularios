@@ -1,0 +1,51 @@
+form{
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+}
+
+#txtNombre,
+#txtContrasena{
+    width: 195px;
+    height: 40;
+}
+form button{
+    display: block;
+    margin: auto;
+}
+.botonRegistrarse{
+    text-align: center;
+}
+
+#formulario2{
+    width: 500px;
+}
+
+#txtCorreo, #txtConfirmarCorreo{
+    width: 495px;
+}
+#OlCon{
+    text-align: center;
+    font-size: 20px;
+}
+
+#formulario3{
+    width: 500px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+}
+#txtRegistrarse, #txtApellido, 
+#txtTélefono, #dttFechaNacimiento,
+#lstNivelAcademico, #RCorreo{
+    width: 495px;
+} 
+
+#lstDepartamentos{
+    width: 200px;
+}
+
+
